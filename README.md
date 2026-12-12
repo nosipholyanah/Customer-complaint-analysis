@@ -45,7 +45,7 @@ These are leads for a quality team to investigate, not conclusions:
 ## Dashboard
 Built in Power BI from the `complaints_dashboard` SQL view. It includes slicers for shift, supplier, complaint type, month and production line, plus cost and escalation views.
 
-*A PDF export is in the [`dashboards/`](dashboard/) folder.*
+*A PDF export is in the [`dashboards/`](Dashboards/Complaints_dashboard.pdf) folder.*
 
 ## How the project is built
 
