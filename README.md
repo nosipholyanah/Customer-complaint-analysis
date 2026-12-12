@@ -4,7 +4,7 @@
 
 Excel → PostgreSQL → Python (EDA) → Power BI
 
-![Dashboard overview](dashboard/dashboard_overview.png)
+![Dashboard overview](dashboards/dashboard_overview.png)
 
 ---
 
@@ -45,7 +45,7 @@ These are leads for a quality team to investigate, not conclusions:
 ## Dashboard
 Built in Power BI from the `complaints_dashboard` SQL view. It includes slicers for shift, supplier, complaint type, month and production line, plus cost and escalation views.
 
-*A PDF export is in the [`dashboard/`](dashboard/) folder.*
+*A PDF export is in the [`dashboards/`](dashboard/) folder.*
 
 ## How the project is built
 
@@ -84,7 +84,7 @@ Customer-complaint-analysis/
 ├── sql/         Table creation, business-question queries and the dashboard view
 ├── results/     Query result exports (CSV)
 ├── notebook/    Python cleaning and EDA notebook (.ipynb)
-├── dashboard/   Dashboard screenshot and PDF export
+├── dashboards/   Dashboard screenshot and PDF export
 └── README.md
 ```
 
