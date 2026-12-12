@@ -4,7 +4,7 @@
 
 Excel → PostgreSQL → Python (EDA) → Power BI
 
-![Dashboard overview](dashboards/dashboard_overview.png)
+![Dashboard overview](Dashboards/dashboard_overview.png)
 
 ---
 
