@@ -100,7 +100,7 @@ PostgreSQL · SQL · Python (pandas, matplotlib, seaborn) · Google Colab · Pow
 ## About me
 I'm a data analytics postgraduate student with a background in quality management, procurement and operations, building towards a career in data analysis and business intelligence.
 
-**Nosipho Lyanah Sibanda** · [LinkedIn](https://www.linkedin.com/in/nosipho-lyanah-sibanda-da/) · [GitHub](https://github.com/nosipholyanah) · [Portfolio]([https://github.com/nosipholyanah]
+**Nosipho Lyanah Sibanda** · [LinkedIn](https://www.linkedin.com/in/nosipho-lyanah-sibanda-da/) · [GitHub](https://github.com/nosipholyanah) · [Portfolio](https://github.com/nosipholyanah)
 
 
 
