@@ -53,7 +53,7 @@ Built in Power BI from the `complaints_dashboard` SQL view. It includes slicers 
 |---|---|---|
 | 1. Data creation | Excel | Built four related tables from my knowledge of the process |
 | 2. Database | PostgreSQL (pgAdmin) | Designed the schema with primary and foreign keys, loaded the data and wrote queries for each business question |
-| 3. Cleaning and EDA | Python (pandas, matplotlib) in Google Colab | Checked data quality, merged the tables, explored patterns and cost |
+| 3. Cleaning and EDA | Python (pandas, matplotlib) in Jupyter Notebook | Checked data quality, merged the tables, explored patterns and cost |
 | 4. Dashboard | Power BI | Built an interactive dashboard from a SQL view that joins the four tables |
 
 ### Data model
@@ -80,27 +80,27 @@ Built in Power BI from the `complaints_dashboard` SQL view. It includes slicers 
 ## Repository structure
 ```
 Customer-complaint-analysis/
-├── data/        Source CSV files and the cleaned dataset
+├── data/        Source CSV files (complaints, products, customers, suppliers)
 ├── sql/         Table creation, business-question queries and the dashboard view
 ├── results/     Query result exports (CSV)
 ├── notebook/    Python cleaning and EDA notebook (.ipynb)
-├── Dashboards/   Dashboard screenshot and PDF export
+├── Dashboards/  Dashboard screenshot and PDF export
 └── README.md
 ```
 
 ## How to reproduce
 1. **Database:** create a PostgreSQL database, then run the table scripts in `sql/` and import the CSVs from `data/` in this order: suppliers, customers, products, complaints.
 2. **Queries:** run the business-question queries in `sql/` and compare with the files in `results/`.
-3. **Notebook:** open the notebook in `notebook/` in Google Colab, upload the four source CSVs and run all cells.
+3. **Notebook:** open the notebook in `notebook/` with Jupyter Notebook (it reads the four source CSVs from `data/`) and run all cells.
 4. **Dashboard:** run `SELECT * FROM complaints_dashboard;`, export the result to CSV and load it into Power BI.
 
 ## Tools
-PostgreSQL · SQL · Python (pandas, matplotlib, seaborn) · Google Colab · Power BI · Excel
+PostgreSQL · SQL · Python (pandas, matplotlib) · Jupyter Notebook · Power BI · Excel
 
 ## About me
 I'm a data analytics postgraduate student with a background in quality management, procurement and operations, building towards a career in data analysis and business intelligence.
 
-**Nosipho Lyanah Sibanda** · [LinkedIn](https://www.linkedin.com/in/nosipho-lyanah-sibanda-da/) · [GitHub](https://github.com/nosipholyanah) · [Portfolio](https://github.com/nosipholyanah)
+**Nosipho Lyanah Sibanda** · [LinkedIn](https://www.linkedin.com/in/nosipho-lyanah-sibanda-da/) · [GitHub](https://github.com/nosipholyanah)
 
 
 
